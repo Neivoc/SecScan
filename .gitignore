@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.idea/
+.vscode/
+*.log
+*.tmp
+*.crdownload
+config.json
+.claude/
+# Ignore reports folder if user doesn't want to track analysis results
+# But maybe we keep them locally ignored? Let's be safe and ignore output folders if standard names are used, 
+# but user seems to use custom paths. Just standard python ignores for now.

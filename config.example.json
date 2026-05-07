@@ -1,0 +1,8 @@
+{
+    "parent_path": "C:/RUTA/AL/DIRECTORIO/ESCANEO_SAST",
+    "kiuwan_cli": "C:/RUTA/A/KiuwanLocalAnalyzer/bin/agent.cmd",
+    "kiuwan_usr": "TU_USUARIO_KIUWAN",
+    "kiuwan_psw": "TU_PASSWORD_KIUWAN",
+    "bit_usr": "TU_USUARIO_BITBUCKET",
+    "bit_psw": "TU_TOKEN_BITBUCKET"
+}
